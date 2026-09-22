@@ -10,7 +10,7 @@
     "margin-left": 8,
     "margin-right": 8,
 
-    "modules-left": ["hyprland/window", "wlr/taskbar", "mpris"],
+    "modules-left": ["hyprland/window", "wlr/taskbar"],
     "modules-center": ["hyprland/workspaces"],
     "modules-right": ["bluetooth", "network", "custom/vpn", "clock", "tray", "custom/power"],
 

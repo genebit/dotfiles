@@ -147,6 +147,7 @@ _link() {
 
 _link "$DOTFILES_DIR/config/hypr"      "$HOME/.config/hypr"
 _link "$DOTFILES_DIR/config/waybar"    "$HOME/.config/waybar"
+_link "$DOTFILES_DIR/config/systemd/user/waybar.service" "$HOME/.config/systemd/user/waybar.service"
 _link "$DOTFILES_DIR/config/kitty"     "$HOME/.config/kitty"
 _link "$DOTFILES_DIR/config/rofi"      "$HOME/.config/rofi"
 _link "$DOTFILES_DIR/config/gtk-3.0"   "$HOME/.config/gtk-3.0"
@@ -166,6 +167,11 @@ chmod +x "$DOTFILES_DIR/config/rofi/appmenu.sh"
 chmod +x "$DOTFILES_DIR/config/rofi/powermenu.sh"
 
 log "Dotfiles symlinked."
+
+info "Enabling waybar systemd service..."
+systemctl --user daemon-reload
+systemctl --user enable waybar.service
+log "waybar.service enabled (auto-restarts on crash)."
 
 # ─── Wallpaper ───────────────────────────────────────────────────────────────
 
@@ -229,6 +235,7 @@ echo ""
 echo "  Symlinked configs:"
 echo "    ~/.config/hypr       → hyprland, hypridle, hyprlock, workspace script"
 echo "    ~/.config/waybar     → dual-monitor bar + power menu"
+echo "    ~/.config/systemd/user/waybar.service → auto-restart waybar on crash"
 echo "    ~/.config/kitty      → gruvbox terminal"
 echo "    ~/.config/rofi       → power menu theme"
 echo "    ~/.config/wofi       → app launcher"

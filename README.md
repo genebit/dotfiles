@@ -13,6 +13,7 @@ A dual-monitor Hyprland setup featuring dynamic workspace pairing and a consiste
 |--------|-------------|
 | `hypr/` | Hyprland WM, hypridle, hyprlock, dynamic workspace script |
 | `waybar/` | Status bar (dual-monitor), power menu, VPN toggle |
+| `systemd/user/waybar.service` | Runs waybar under systemd (`Restart=always`) so it auto-recovers from crashes instead of staying down |
 | `kitty/` | Terminal — Gruvbox, JetBrainsMono, 88% opacity |
 | `rofi/` | App launcher + power menu |
 | `gtk-3.0/4.0/` | Breeze dark theme, Papirus-Dark icons |
