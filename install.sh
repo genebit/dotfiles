@@ -78,7 +78,7 @@ PACMAN_PACKAGES=(
     pavucontrol
     # Fonts
     ttf-jetbrains-mono-nerd ttf-firacode-nerd ttf-fira-code
-    ttf-fira-sans ttf-liberation noto-fonts noto-fonts-emoji
+    ttf-fira-sans ttf-liberation noto-fonts noto-fonts-emoji terminus-font
     woff2-font-awesome otf-geist-mono-nerd inter-font
     # GTK theme / icons / cursor
     breeze-gtk

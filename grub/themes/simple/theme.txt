@@ -3,18 +3,18 @@ desktop-color: "#000000"
 
 # Images must be 8-bit RGB/RGBA PNGs: GRUB can't load grayscale or 16-bit ones.
 + boot_menu {
-    left = 32%
+    left = 30%
     top = 30%
-    width = 36%
+    width = 40%
     height = 45%
-    item_font = "Liberation Sans Regular 24"
+    item_font = "Terminus Bold 32"
     item_color = "#ffffff"
     selected_item_color = "#000000"
     item_pixmap_style = "item_*.png"
     selected_item_pixmap_style = "sel_*.png"
     item_height = 72
     item_spacing = 20
-    item_padding = 28
+    item_padding = 56
     icon_width = 0
     icon_height = 0
     scrollbar = false

@@ -20,7 +20,7 @@ A dual-monitor Hyprland setup featuring dynamic workspace pairing and a consiste
 | `cava/` | Waybar audio visualizer output |
 | `home/` | `.bashrc` (aliases: `php`, `composer`, `clock`) |
 | `wallpapers/` | Desktop wallpaper managed by `swww` |
-| `grub/themes/simple/` | Minimal GRUB theme — black background, rounded white entry boxes (optional, installed via `scripts/grub/install-theme.sh`) |
+| `grub/themes/simple/` | Minimal GRUB theme — black background, white outlined cards, Terminus pixel font (optional, installed via `scripts/grub/install-theme.sh`) |
 
 ## Keybindings (The Essentials)
 
