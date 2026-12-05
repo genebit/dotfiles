@@ -180,6 +180,16 @@ mkdir -p "$HOME/Pictures/wallpapers"
 cp "$DOTFILES_DIR/wallpapers/wall.jpg" "$HOME/Pictures/wallpapers/wall.jpg"
 log "Wallpaper installed at ~/Pictures/wallpapers/wall.jpg"
 
+# ─── GRUB theme ──────────────────────────────────────────────────────────────
+
+echo ""
+read -rp "  Install the simple GRUB theme? [y/N]: " install_grub
+if [[ "${install_grub,,}" == "y" ]]; then
+    info "Installing GRUB theme..."
+    bash "$DOTFILES_DIR/scripts/grub/install-theme.sh"
+    log "GRUB theme installed."
+fi
+
 # ─── Dev stack ───────────────────────────────────────────────────────────────
 
 echo ""
